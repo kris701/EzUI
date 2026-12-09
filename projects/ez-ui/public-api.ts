@@ -34,6 +34,7 @@ export * from './src/components/table/sorts/table.sortable';
 export * from './src/components/table/table';
 export * from './src/components/textinput';
 export * from './src/components/list';
+export * from './src/components/usericon';
 
 // Helpers
 export * from './src/helpers/compressImage';

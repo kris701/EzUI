@@ -150,6 +150,12 @@ export class AppComponent {
 						visible : true
 					} as MenuItem,
 					{
+						label: 'User Icon',
+						icon: 'user',
+						routerLink: '/other/usericon',
+						visible : true
+					} as MenuItem,
+					{
 						label: 'Icon Selector',
 						icon: 'circle',
 						routerLink: '/other/iconselector',
