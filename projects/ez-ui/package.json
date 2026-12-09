@@ -1,6 +1,6 @@
 {
 	"name": "@kris701/ez-ui",
-	"version": "1.8.2",
+	"version": "1.8.3",
 	"peerDependencies": {
 		"@taiga-ui/addon-mobile": "^5.36.0",
 		"@taiga-ui/core": "^5.36.0",

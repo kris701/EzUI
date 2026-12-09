@@ -149,9 +149,9 @@ import { compressImage } from '../helpers/compressImage';
 	`
 })
 export class EzUIUserIcon implements OnChanges {
-	@Input() name : string = "";
-	@Input() iconBase64: string = "";
-	@Output() iconBase64Change = new EventEmitter<string>();
+	@Input() name : string | null = null;
+	@Input() iconBase64: string | null = null;
+	@Output() iconBase64Change = new EventEmitter<string | null>();
 
 	@Input() size: "l" | "m" | "s" = 'm';
 
@@ -168,7 +168,7 @@ export class EzUIUserIcon implements OnChanges {
 	}
 
 	public update() {
-		if (this.iconBase64 == "") {
+		if (!this.iconBase64 && this.name) {
 			let split = this.name.split(' ');
 			if (split.length > 1)
 				this.altText.set(split[0][0] + split[1][0])
