@@ -4,7 +4,7 @@
   "compileOnSave": false,
   "compilerOptions": {
     "paths": {
-      "EzUI": ["./dist/ez-ui"]
+      "EzUI": ["./dist/@kris701/ez-ui"]
     },
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,

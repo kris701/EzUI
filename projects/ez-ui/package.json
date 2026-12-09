@@ -1,16 +1,7 @@
 {
 	"name": "@kris701/ez-ui",
-	"version": "1.7.3",
+	"version": "1.8.0",
 	"peerDependencies": {
-		"@angular/common": "^22.3.0",
-		"@angular/core": "^22.3.0"
-	},
-	"license": "MIT",
-	"repository": {
-		"type": "git",
-		"url": "git://github.com/kris701/EzUI.git"
-	},
-	"dependencies": {
 		"@taiga-ui/addon-mobile": "^5.33.0",
 		"@taiga-ui/core": "^5.33.0",
 		"@taiga-ui/kit": "^5.33.0",
@@ -18,8 +9,19 @@
 		"@taiga-ui/addon-table": "^5.33.0",
 		"compressorjs": "^1.4.0",
 		"marked": "^18.0.6",
-		"tslib": "^2.3.0",
-		"uuid": "^14.0.3"
+		"@angular/common": "^22.3.0",
+		"@angular/core": "^22.3.0",
+		"uuid": "^14.0.3",
+		"less": "^4.9.1"
 	},
-	"sideEffects": false
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git://github.com/kris701/EzUI.git"
+	},
+	"dependencies": {
+		"tslib": "^2.3.0"
+	},
+	"sideEffects": false,
+	"exports":"./public-api.ts"
 }
