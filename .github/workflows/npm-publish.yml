@@ -50,7 +50,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: dist
-          path: ./dist/ez-ui
+          path: ./dist/@kris701/ez-ui
 
   publish-npm:
     name: Publish (NPM)
@@ -70,11 +70,11 @@ jobs:
         uses: actions/download-artifact@v5
         with:
           name: dist
-          path: ./dist/ez-ui
+          path: ./dist/@kris701/ez-ui
 
       - name: Publish Package
         run: |
-            cd ./dist/ez-ui
+            cd ./dist/@kris701/ez-ui
             npm publish --access public
 
   publish-github:
@@ -96,13 +96,13 @@ jobs:
         uses: actions/download-artifact@v5
         with:
           name: dist
-          path: ./dist/ez-ui
+          path: ./dist/@kris701/ez-ui
 
       - name: Publish Package
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-            cd ./dist/ez-ui
+            cd ./dist/@kris701/ez-ui
             npm publish --access public
 
   publish-local:
@@ -122,10 +122,10 @@ jobs:
         uses: actions/download-artifact@v5
         with:
           name: dist
-          path: ./dist/ez-ui
+          path: ./dist/@kris701/ez-ui
 
       - name: Pack package (for Git release)
-        run: npm pack ./dist/ez-ui/
+        run: npm pack ./dist/@kris701/ez-ui/
 
       - name: Create Tag
         continue-on-error: true
